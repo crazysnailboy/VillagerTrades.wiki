@@ -1,1 +1,5 @@
-Welcome to the VillagerTrades wiki!
+## Adding Villager Professions and Careers
+
+[[Adding Professions]]
+
+[[Adding Careers]]
