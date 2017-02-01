@@ -5,3 +5,9 @@
 [[Adding Professions]]
 
 [[Adding Careers]]
+
+### Adding and Removing Trades
+
+[[Adding Trades]]
+
+[[Removing Trades]]
