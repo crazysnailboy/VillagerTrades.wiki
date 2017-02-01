@@ -6,6 +6,8 @@
 
 [[Adding Careers]]
 
+[[Adding Career Levels]]
+
 ### Adding and Removing Trades
 
 [[Adding Trades]]
