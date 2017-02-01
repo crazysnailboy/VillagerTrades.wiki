@@ -2,7 +2,7 @@ To create a profession, you need a profession object which includes a name, and 
 
 You also need to provide an array of one or more career names.
 
-This example creates a villager with the name "vtt:tinkerer" and adds a single career named tinkerer:
+This example creates a villager with the name "vtt:tinkerer" and adds a single career named "tinkerer":
 
 
     {
