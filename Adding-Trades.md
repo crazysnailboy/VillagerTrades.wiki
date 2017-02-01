@@ -2,13 +2,13 @@ To create a trade, you need to create an object with a profession and a career, 
 
 Each recipe object needs to specify a career level, and needs to contain a buy and a sell object, which each have as a minimum the item and number of items being traded.
 
-[Basic Buying and Selling Trades](#Basic-Buying-and-Selling-Trades)
+[Basic Trades](#basic-trades)
 
-[Random Enchantments and Potion Effects](#Random-Enchantments-and-Potion-Effects)
+[Random Enchantments and Potion Effects](#random-enchantments-and-potion-effects)
 
 
 
-### Basic Buying and Selling Trades
+### Basic Trades
 
 This example adds two new trades to the fletcher career, which enabled Fletchers to buy Flint and Feathers at career level 1:
 
