@@ -85,7 +85,7 @@ You can use damage values to specify particular subitems to trade with villagers
 This example shows a villager called a Dyer who will buy Rose Red or Cactus Green dye at career level 1:
 
     { 
-        Profession: "vtt:dyer", 
+        Profession:"vtt:dyer", 
         Career:"dyer",
 
         Offers:{
@@ -127,7 +127,7 @@ As with vanilla trades where a random enchantment will be placed on certain obje
 This example shows a Tool Smith selling an diamond sword with a random enchantment at career level 3:
 
     { 
-        Profession: "minecraft:smith", 
+        Profession:"minecraft:smith", 
         Career:"tool",
 
         Offers:{
@@ -181,10 +181,10 @@ Here is another example using the Fletcher - this time he sells tipped arrows wi
 
 You can use the tag object to specify NBT data for the items being bought or sold.
 
-Here is an example of a custom villager called an Author, who sells books with stories in them at level 1:
+Here is an example of a custom villager called an Author, who sells books with stories in them at career level 1:
 
     { 
-        Profession: "vtt:author", 
+        Profession:"vtt:author", 
         Career:"author",
 
         Offers:{
@@ -215,3 +215,51 @@ Here is an example of a custom villager called an Author, who sells books with s
 
 
 ### Items and Emeralds for Items
+
+In the same way that Fishermen will trade you raw fish and emeralds for cooked fish, or Librarians will trade books and emeralds for enchanted books, you can create trades which allow items and emeralds to be traded for other items.
+
+Here is an example of our Necromancer who will take mob heads and emeralds, and give you spawn eggs in return:
+
+    { 
+        Profession:"minecraft:priest", 
+        Career:"necromancer",
+
+        Offers:{
+            Recipes:[
+                {
+                    action:"add", CareerLevel:1,
+                    buy:{
+                        id:"minecraft:skull",
+                        Count:1,
+                        Damage:0
+                    },
+                    buyB:{
+                        id:"minecraft:emerald",
+                        Count:{min:8,max:12}
+                    },
+                    sell:{
+                        id:"minecraft:spawn_egg",
+                        Count:1,
+                        tag:{EntityTag:{id:"minecraft:skeleton"}}
+                    }
+                },
+                {
+                    action:"add", CareerLevel:1,
+                    buy:{
+                        id:"minecraft:skull",
+                        Count:1,
+                        Damage:2
+                    },
+                    buyB:{
+                        id:"minecraft:emerald",
+                        Count:{min:8,max:12}
+                    },
+                    sell:{
+                        id:"minecraft:spawn_egg",
+                        Count:1,
+                        tag:{EntityTag:{id:"minecraft:zombie"}}
+                    }
+                }
+            ]
+        }
+    }
