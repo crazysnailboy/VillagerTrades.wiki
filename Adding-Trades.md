@@ -2,10 +2,17 @@ To create a trade, you need to create an object with a profession and a career, 
 
 Each recipe object needs to specify a career level, and needs to contain a buy and a sell object, which each have as a minimum the item and number of items being traded.
 
+The format of these trades should be familiar with anybody who's used the /summon command to summon a villager with custom trades, and the syntax is very similar with only a couple of differences.
+
 [Basic Trades](#basic-trades)
+
+[Damage Values](#damage-values)
 
 [Random Enchantments and Potion Effects](#random-enchantments-and-potion-effects)
 
+[Items with NBT Data](#items-with-nbt-data)
+
+[Items and Emeralds for Items](#items-and-emeralds-for-items)
 
 
 ### Basic Trades
@@ -70,6 +77,49 @@ This example shows a Butcher selling cookef beef at career level 2:
         }
     }
 
+
+### Damage Values
+
+You can use damage values to specify particular subitems to trade with villagers.
+
+This example shows a villager called a Dyer who will buy Rose Red or Cactus Green dye at career level 1:
+
+    { 
+        Profession: "vtt:dyer", 
+        Career:"dyer",
+
+        Offers:{
+            Recipes:[
+                {
+                    action:"add", 
+                    CareerLevel:1,
+                    buy:{
+                        id:"minecraft:dye",
+                        Damage:1,
+                        Count:{min:15,max:20}
+                    },
+                    sell:{
+                        id:"minecraft:emerald",
+                        Count:1
+                    }
+                },
+                {
+                    buy:{
+                        id:"minecraft:dye",
+                        Damage:2,
+                        Count:{min:15,max:20}
+                    },
+                    sell:{
+                        id:"minecraft:emerald",
+                        Count:1
+                    }
+                }
+            ]
+        }
+    }
+
+
+
 ### Random Enchantments and Potion Effects
 
 As with vanilla trades where a random enchantment will be placed on certain objects sold - Swords from Weapon Smiths for example - you can create your own trades which apply the same random enchament logic.
@@ -101,7 +151,7 @@ This example shows a Tool Smith selling an diamond sword with a random enchantme
 
 As an extension of this, it's also possible to trade items with random potion effects. This could include potions (obviously!) or tipped arrows, or any other items where a potion effect is appropriate.
 
-Here another example using the Fletcher - this time he sells tipped arrows with a random potion effect at career level 3:
+Here is another example using the Fletcher - this time he sells tipped arrows with a random potion effect at career level 3:
 
     { 
         Profession:"minecraft:farmer",
@@ -127,3 +177,41 @@ Here another example using the Fletcher - this time he sells tipped arrows with 
     }
 
 
+### Items with NBT Data
+
+You can use the tag object to specify NBT data for the items being bought or sold.
+
+Here is an example of a custom villager called an Author, who sells books with stories in them at level 1:
+
+    { 
+        Profession: "vtt:author", 
+        Career:"author",
+
+        Offers:{
+            Recipes:[
+                {
+                    action:"add", CareerLevel:1,
+                    buy:{
+                        id:"minecraft:emerald",
+                        Count:{min:5,max:5}
+                    },
+                    sell:{
+                        id:"minecraft:written_book",
+                        Count:1,
+                        tag:{
+                            title:"An Amazing Book",
+                            author:"A. Villager",
+                            generation:1,
+                            pages:[
+                                "{text:\"Once upon a time\",color:black}",
+                                "{text:\"They lived happily every after\",color:black}"
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    }
+
+
+### Items and Emeralds for Items
