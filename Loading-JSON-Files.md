@@ -10,4 +10,4 @@ The mod will expect to find all the custom villager professions and careers in t
 
 The names of the files do not matter, but they must end with a .json file extension.
 
-Reading the internal JAR files can be disabled altogether changing the "loadVillagersFromJar" and "loadTradesFromJar" values within the mod's config file, which is called "vtt.cfg".
+Loading the internal JSON files can be disabled altogether changing the "loadVillagersFromJar" and "loadTradesFromJar" values within the mod's config file, which is called "vtt.cfg".
