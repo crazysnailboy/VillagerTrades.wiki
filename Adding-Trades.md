@@ -2,7 +2,7 @@ To create a trade, you need to create an object with a profession and a career, 
 
 Each recipe object needs to specify a career level, and needs to contain a buy and a sell object, which each have as a minimum the item and number of items being traded.
 
-The format of these trades should be familiar with anybody who's used the /summon command to summon a villager with custom trades, and the syntax is very similar with only a couple of differences.
+The format of these trades should be familiar to anybody who's used the /summon command to summon a villager with custom trades, as the syntax is very similar with only a couple of differences.
 
 [Basic Trades](#basic-trades)
 
