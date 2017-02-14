@@ -57,7 +57,7 @@ This example adds two new trades to the fletcher career, which enabled Fletchers
 }
 ```
 
-To make a trade where the villager is selling items rather than buying them, simple switch the buy item and the sell item around so that the sell item is an emerald.
+To make a trade where the villager is selling items rather than buying them, simply switch the buy item and the sell item around so that the sell item is an emerald.
 
 This example shows a Butcher selling cookef beef at career level 2:
 
