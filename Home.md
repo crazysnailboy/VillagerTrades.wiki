@@ -1,4 +1,4 @@
-# Village Trade Tables
+# Villager Trade Tables
 
 [[Loading JSON Files]]
 
