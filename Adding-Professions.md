@@ -4,7 +4,7 @@ You also need to provide an array of one or more career names.
 
 This example creates a villager with the name "vtt:tinkerer" and adds a single career named "tinkerer":
 
-'''
+```
 {
 	profession: {
 		name: "vtt:tinkerer",
@@ -15,4 +15,4 @@ This example creates a villager with the name "vtt:tinkerer" and adds a single c
 		"tinkerer"
 	]
 }
-'''
+```
