@@ -132,7 +132,7 @@ This example shows a villager called a Dyer who will buy Rose Red or Cactus Gree
 
 As with vanilla trades where a random enchantment will be placed on certain objects sold - Swords from Weapon Smiths for example - you can create your own trades which apply the same random enchament logic.
 
-This example shows a Tool Smith selling an diamond sword with a random enchantment at career level 3:
+This example shows a Tool Smith selling an diamond shovel with a random enchantment at career level 3:
 
 ```
 { 
