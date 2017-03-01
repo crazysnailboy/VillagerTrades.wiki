@@ -285,6 +285,15 @@ Here is an example of our Necromancer who will take mob heads and emeralds, and 
 
 A multiple choice trade is one whereby an array of items can be specified, and the system will choose one item from the list to apply to a villager. This way, not all villagers of the same career will have the same items for sale.
 
+[Multiple Choice with Arrays of Properties](#multiple-choice-with-arrays-of-properties)
+
+[Multiple Choice with Arrays of Objects](#multiple-choice-with-arrays-of-objects)
+
+
+#### Multiple Choice with Arrays of Properties
+
+The id, Count, Damage and tag properties can be specified as arrays rather than values or objects.
+
 Here is an example of an Armorer who will sell one of a Diamond Helmet, Diamond Chestplate, Diamond Leggings or Diamond Boots:
 
 ```
@@ -329,8 +338,39 @@ Here is an example of an Armorer who will sell one of a Diamond Helmet, Diamond 
 	}
 }
 ```
-
 Note that the buy count and sell count are also arrays. These are applied to the items being traded by selecting the element from the same position as the selected item. So a Diamond Helmet will be sold for between 10 and 12 emeralds, a chestplate for between 16 and 19, and so on.
+
+#### Multiple Choice with Arrays of Objects
+
+Multiple choice trades can also be performed by specifying arrays rather than objects for the buy, buyB and sell elements.
+
+Here is an example of a brewer who will trade either Carrots and Emeralds for Golden Carrots, or Melons and Emeralds for Glistering Melons:
+
+```
+{ 
+	Profession:"vtt:brewer",
+	Career:"brewer",
+
+	Offers:{
+		Recipes:[
+			{
+				action:"add", CareerLevel:1, 
+				buyB:{id:"minecraft:emerald",Count:1},
+				buy:[
+					{id:"minecraft:carrot",Count:1},
+					{id:"minecraft:melon",Count:1}
+				],
+				sell:[
+					{id:"minecraft:golden_carrot",Count:1},
+					{id:"minecraft:speckled_melon",Count:1}
+				]
+			}
+		]
+	}
+}
+```
+
+If the arrays are the same length, the same index will be used for each. If the arrays are different lengths, a random element will be chosen from each array.
 
 
 ### Adding Chance to Trades
