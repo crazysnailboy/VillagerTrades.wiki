@@ -40,7 +40,7 @@ Here is an example of removing all the level 4 trades from a Cartographer:
 
 	Offers:{
 		Recipes:[
-			{action:"clear", CareerLevel:4},
+			{action:"clear", CareerLevel:4}
 		]
 	}
 }
@@ -55,7 +55,7 @@ And here is an example of removing all of the trades from a Cartographer:
 
 	Offers:{
 		Recipes:[
-			{action:"clear"},
+			{action:"clear"}
 		]
 	}
 }
