@@ -6,21 +6,57 @@ The system will then find a trade which matches the items for that career and ca
 
 Here is an example of removing the rotten flesh trade from the Cleric:
 
-    { 
-        Profession:"minecraft:priest", 
-        Career:"cleric",
+```
+{ 
+	Profession:"minecraft:priest", 
+	Career:"cleric",
 
-        Offers:{
-            Recipes:[
-                {
-                    action:"remove", CareerLevel:1,
-                    buy:{
-                        id:"minecraft:rotten_flesh"
-                    },
-                    sell:{
-                        id:"minecraft:emerald"
-                    }
-                }
-            ]
-        }
-    }
+	Offers:{
+		Recipes:[
+			{
+				action:"remove", CareerLevel:1,
+				buy:{
+					id:"minecraft:rotten_flesh"
+				},
+				sell:{
+					id:"minecraft:emerald"
+				}
+			}
+		]
+	}
+}
+```
+
+You can also remove all trades from a career, or from a particular career level.
+
+To do this, add an element to the Recipes collection with an action of "clear", and optionally a CareerLevel value.
+
+Here is an example of removing all the level 4 trades from a Cartographer:
+
+```
+{ 
+	Profession:"minecraft:librarian", 
+	Career:"cartographer",
+
+	Offers:{
+		Recipes:[
+			{action:"clear", CareerLevel:4},
+		]
+	}
+}
+```
+
+And here is an example of removing all of the trades from a Cartographer:
+
+```
+{ 
+	Profession:"minecraft:librarian", 
+	Career:"cartographer",
+
+	Offers:{
+		Recipes:[
+			{action:"clear"},
+		]
+	}
+}
+```
