@@ -18,6 +18,8 @@ The format of these trades should be familiar to anybody who's used the /summon 
 
 [Adding Chance to Trades](#adding-chance-to-trades)
 
+[Maximum Uses and Rewarding XP](#maximum-uses-and-rewarding-xp)
+
 
 ### Basic Trades
 
@@ -441,6 +443,35 @@ Here's another example of an Armorer, but this time there's a 25% chance of each
 					id:"minecraft:diamond_boots",
 					Count:1,
 					tag:{ench:"random"}
+				}
+			}
+		]
+	}
+}
+```
+
+###Maximum Uses and Rewarding XP
+
+As when summoning villagers, you can specify for each trade the number of times it can be used before it becomes disabled, and whether or not that trade rewards the player with XP.
+
+Here is an example of a Nitwit villager trading poisionous potatoes, but with no XP being rewarded and the maximum uses being set:
+
+```
+{ 
+	Profession:"minecraft:nitwit", 
+	Career:"nitwit",
+
+	Offers:{
+		Recipes:[
+			{
+				action:"add", CareerLevel:1, maxUses:9999999, rewardExp:false,
+				buy:{
+					id:"minecraft:poisonous_potato",
+					Count:{min:15,max:19}
+				},
+				sell:{
+					id:"minecraft:emerald",
+					Count:1
 				}
 			}
 		]
