@@ -6,11 +6,11 @@ So the folder structure for your pack will look like this:
 
 ```
 assets
-	vtt
-		lang
-		textures
-			entity
-				villager
-				zombie_villager
+  vtt
+    lang
+    textures
+      entity
+        villager
+        zombie_villager
 ```
 
