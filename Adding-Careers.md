@@ -2,11 +2,17 @@ To add a career to an existing profession, you need a profession object which in
 
 This example adds a new career to the priest profession (the purple robed ones), named "necromancer":
 
-    {
-        profession: {
-            name: "minecraft:priest"
-        },
-        careers: [
-            "necromancer"
-        ]
-    }
+```
+{
+	profession: {
+		name: "minecraft:priest"
+	},
+	careers: [
+		"necromancer"
+	]
+}
+```
+
+To set the name that players will see in the trading GUI for your new careers, you'll want to use a resource pack.
+
+See [[Resource Packs]] for more information.
