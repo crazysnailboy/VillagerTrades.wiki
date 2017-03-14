@@ -36,3 +36,13 @@ This example uses two custom textures - one for the villager and one for the zom
 For the example, we want to add a texture file called "tinkerer.png" to the "assets\vtt\textures\entity\villager" folder in our resource pack, and we want to add a texture called "zombie_tinkerer.png" to the "assets\vtt\textures\entity\zombie_villager" folder.
 
 ### Career Names
+
+To specify the name that the player will see for the career when they open the trading GUI, we'll need to add a language file.
+
+The Minecraft Wiki explains in more detail how language files work and what you should name them depending on which language you wish to use, but for the purposes of the example I'm going to assume we're using U.S. English, and so we're going to create a file in the "lang" folder called "en_us.lang", and enter the following:
+
+```
+entity.Villager.tinkerer=Tinkerer
+```
+
+"entity.Villager.tinkerer" is how the game will itentify our new tinkerer career. "Tinkerer" is what we want to appear in the trading GUI.
