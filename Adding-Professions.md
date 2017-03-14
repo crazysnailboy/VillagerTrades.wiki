@@ -17,10 +17,6 @@ This example creates a villager with the name "vtt:tinkerer" and adds a single c
 }
 ```
 
-You can localise the villager names using language files, just as you would with a vanilla villager. This is done for each career rather than each profession, so to make our Tinerere display "Tinkerer" in the trading GUI, just add:
+If you're not using textures that are bundled with the mod or are part of Vanilla Minecraft, you'll need to add those using a custom resource pack.
 
-```
-entity.Villager.tinkerer=Tinkerer
-```
-
-to a language file and include it in a resource pack.
+See [[Resource Packs]] for more information.
