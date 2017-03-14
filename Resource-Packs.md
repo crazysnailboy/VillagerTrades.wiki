@@ -14,3 +14,25 @@ assets
         zombie_villager
 ```
 
+### Villager Textures
+
+Here's the same example villager, the Tinkerer, that was included on the [[Adding Professions]] page.
+
+This example uses two custom textures - one for the villager and one for the zombie villager.
+
+```
+{
+	profession: {
+		name: "vtt:tinkerer",
+		texture: "vtt:textures/entity/villager/tinkerer.png",
+		zombieTexture: "vtt:textures/entity/zombie_villager/zombie_tinkerer.png"
+	},
+	careers: [
+		"tinkerer"
+	]
+}
+```
+
+For the example, we want to add a texture file called "tinkerer.png" to the "assets\vtt\textures\entity\villager" folder in our resource pack, and we want to add a texture called "zombie_tinkerer.png" to the "assets\vtt\textures\entity\zombie_villager" folder.
+
+### Career Names
