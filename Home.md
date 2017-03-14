@@ -15,3 +15,7 @@
 [[Adding Trades]]
 
 [[Removing Trades]]
+
+### Adding Client-Only Resources
+
+[[Resource Packs]]
