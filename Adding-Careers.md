@@ -12,7 +12,6 @@ This example adds a new career to the priest profession (the purple robed ones),
 	]
 }
 ```
+To set the name that players will see in the trading GUI for your new careers, you'll want to use a resource pack. See [[Resource Packs]] for more information.
 
-To set the name that players will see in the trading GUI for your new careers, you'll want to use a resource pack.
-
-See [[Resource Packs]] for more information.
+For a list of the professions that are included in vanilla Minecraft, see [[Vanilla Professions and Careers]].
