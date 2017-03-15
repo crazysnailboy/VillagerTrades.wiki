@@ -19,7 +19,3 @@
 ### Adding Client-Only Resources
 
 [[Resource Packs]]
-
-### Additional Resources
-
-[[Vanilla Professions and Careers]]
