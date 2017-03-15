@@ -5,7 +5,7 @@ To remove a trade, you need to create an object with a profession and a career, 
 [Clearing Trades](#clearing-trades)
 
 
-###Removing Trades
+### Removing Trades
 
 Each recipe object needs to specify a career level, and needs to contain a buy and a sell object, which each have as a minimum the item traded.
 
@@ -34,7 +34,7 @@ Here is an example of removing the rotten flesh trade from the Cleric:
 }
 ```
 
-###Clearing Trades
+### Clearing Trades
 
 You can also remove all trades from a career, or from a particular career level.
 
