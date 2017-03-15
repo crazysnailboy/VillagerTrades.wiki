@@ -17,8 +17,6 @@ This example creates a villager with the name "vtt:tinkerer" and adds a single c
 }
 ```
 
-If you're not using textures that are bundled with the mod or are part of Vanilla Minecraft, you'll need to add those using a custom resource pack. You'll also want to use the resource pack to set a localised name for the new career(s) you're adding, which will be displayed in the trading GUI. 
+If you're not using textures that are bundled with the mod or are part of vanilla Minecraft, you'll need to add those using a custom resource pack. You'll also want to use the resource pack to set a localised name for the new career(s) you're adding, which will be displayed in the trading GUI.
 
-[[Adding Careers]]
-
-[[Resource Packs]]
+See [[Adding Careers]] and [[Resource Packs]] for more information.
